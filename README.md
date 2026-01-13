@@ -3,10 +3,19 @@
 Nova field for enum in PHP 8.1 and above
 ## Installation
 
-You can install this package in a Laravel app that uses [Nova](https://nova.laravel.com) via composer:
+This serves as a fork for the abandoned and missing original package. Update composer.json:
+
+```json
+"repositories": {
+    {
+        "type": "vcs",
+        "url": "https://github.com/nullthoughts/enum-field"
+    }
+}
+```
 
 ```bash
-composer require suleymanozev/enum-field
+composer update suleymanozev/enum-field
 ```
 
 ## Setup
